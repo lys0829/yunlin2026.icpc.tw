@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- DOMjudge version 9.0.0 -->
+    <meta charset="utf-8">
+    <title>Scoreboard rehearsal - DOMjudge</title>
+    <link rel="icon" href="/favicon.ico?v=9.0.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="/css/bootstrap.min.css?v=9.0.0">
+    <link rel="stylesheet" href="/css/fontawesome-all.min.css?v=9.0.0">
+    <link rel="stylesheet" href="/public/scoreboard-category-color.css">
+    <script src="/js/jquery.min.js?v=9.0.0"></script>
+    <script src="/js/jquery.debounce.min.js?v=9.0.0"></script>
+    <script src="/js/bootstrap.bundle.min.js?v=9.0.0"></script>
+
+    <script src="/js/domjudge.js?v=9.0.0"></script>
+                <link rel="stylesheet" href="/style_domjudge.css?v=9.0.0">
+
+        
+        </head>
+<body class="static">
+        <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                                                                                                                                                    
+    <div data-ajax-refresh-target data-ajax-refresh-after="initializeScoreboard" class="mt-3">
+        
+
+    
+    <div class="card" >
+        <div class="card-header" style="font-family: Roboto, sans-serif;">
+            <div class="row">
+                <div class="col-md-6 col-12">
+                    <span style="font-weight: bold;">The 2026 ICPC Asia Yunlin Regional Contest - Dress Rehearsal</span>
+                </div>
+                <div class="col-md-6 col-12 text-md-end text-start">
+                    <span id="contesttimer">
+                                            scheduled to start at 15:00
+                                    </span>
+                </div>
+            </div>
+        </div>
+
+                                </div> 
+                                <div class="row">
+                                    <div class="col-lg-4 col-sm-6 col-12 mt-4">
+                        <div class="card" style="font-family: Roboto, sans-serif;">
+                            <div class="card-header">Foreign teams</div>
+                            <div class="card-body">
+                                <ul class="list-group list-group-flush">
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/id.svg?v=9.0.0" alt="IDN" title="Indonesia" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/161.svg?v=9.0.0" alt="BINUS University"
+                                                     title="BINUS University">
+                                                                                        BINUS University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/ph.svg?v=9.0.0" alt="PHL" title="Philippines" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/365.svg?v=9.0.0" alt="De La Salle University"
+                                                     title="De La Salle University">
+                                                                                        De La Salle University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/10928.jpg?v=9.0.0" alt="Gifu University"
+                                                     title="Gifu University">
+                                                                                        Gifu University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/th.svg?v=9.0.0" alt="THA" title="Thailand" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/978.svg?v=9.0.0" alt="Kasetsart University - Thailand"
+                                                     title="Kasetsart University - Thailand">
+                                                                                        Kasetsart University - Thailand
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/997.svg?v=9.0.0" alt="Keio University"
+                                                     title="Keio University">
+                                                                                        Keio University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/sg.svg?v=9.0.0" alt="SGP" title="Singapore" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1316.svg?v=9.0.0" alt="National University of Singapore"
+                                                     title="National University of Singapore">
+                                                                                        National University of Singapore
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/kr.svg?v=9.0.0" alt="KOR" title="South Korea" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1735.svg?v=9.0.0" alt="Soongsil University"
+                                                     title="Soongsil University">
+                                                                                        Soongsil University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1987.svg?v=9.0.0" alt="The University of Tokyo"
+                                                     title="The University of Tokyo">
+                                                                                        The University of Tokyo
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1962.svg?v=9.0.0" alt="University of Aizu"
+                                                     title="University of Aizu">
+                                                                                        University of Aizu
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda University"
+                                                     title="Waseda University">
+                                                                                        Waseda University
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-sm-6 col-12 mt-4">
+                        <div class="card" style="font-family: Roboto, sans-serif;">
+                            <div class="card-header">Yunlin On-Site Contest</div>
+                            <div class="card-body">
+                                <ul class="list-group list-group-flush">
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/545.svg?v=9.0.0" alt="Feng Chia University"
+                                                     title="Feng Chia University">
+                                                                                        Feng Chia University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3839.jpg?v=9.0.0" alt="Fu Jen Catholic University"
+                                                     title="Fu Jen Catholic University">
+                                                                                        Fu Jen Catholic University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3044.png?v=9.0.0" alt="Ming Chuan University"
+                                                     title="Ming Chuan University">
+                                                                                        Ming Chuan University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1281.svg?v=9.0.0" alt="National Central University"
+                                                     title="National Central University">
+                                                                                        National Central University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1282.svg?v=9.0.0" alt="National Cheng Kung University"
+                                                     title="National Cheng Kung University">
+                                                                                        National Cheng Kung University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1283.png?v=9.0.0" alt="National Cheng-Chi University"
+                                                     title="National Cheng-Chi University">
+                                                                                        National Cheng-Chi University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/4310.svg?v=9.0.0" alt="National Chi Nan University"
+                                                     title="National Chi Nan University">
+                                                                                        National Chi Nan University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3848.png?v=9.0.0" alt="National Chiayi University"
+                                                     title="National Chiayi University">
+                                                                                        National Chiayi University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1286.svg?v=9.0.0" alt="National Chung Cheng University"
+                                                     title="National Chung Cheng University">
+                                                                                        National Chung Cheng University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/5719.svg?v=9.0.0" alt="National Chung Hsing University"
+                                                     title="National Chung Hsing University">
+                                                                                        National Chung Hsing University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3832.png?v=9.0.0" alt="National Formosa University"
+                                                     title="National Formosa University">
+                                                                                        National Formosa University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1299.svg?v=9.0.0" alt="National Sun-Yat-Sen University"
+                                                     title="National Sun-Yat-Sen University">
+                                                                                        National Sun-Yat-Sen University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/8199.png?v=9.0.0" alt="National Taichung University of Science and Technology"
+                                                     title="National Taichung University of Science and Technology">
+                                                                                        National Taichung University of Science and Technology
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3041.svg?v=9.0.0" alt="National Taipei University"
+                                                     title="National Taipei University">
+                                                                                        National Taipei University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/10681.svg?v=9.0.0" alt="National Taipei University of Business"
+                                                     title="National Taipei University of Business">
+                                                                                        National Taipei University of Business
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1300.svg?v=9.0.0" alt="National Taipei University of Technology"
+                                                     title="National Taipei University of Technology">
+                                                                                        National Taipei University of Technology
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1301.svg?v=9.0.0" alt="National Taiwan Normal University"
+                                                     title="National Taiwan Normal University">
+                                                                                        National Taiwan Normal University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1302.png?v=9.0.0" alt="National Taiwan Ocean University"
+                                                     title="National Taiwan Ocean University">
+                                                                                        National Taiwan Ocean University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1303.svg?v=9.0.0" alt="National Taiwan University"
+                                                     title="National Taiwan University">
+                                                                                        National Taiwan University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1308.svg?v=9.0.0" alt="National Tsing Hua University"
+                                                     title="National Tsing Hua University">
+                                                                                        National Tsing Hua University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/6740.svg?v=9.0.0" alt="National University of Kaohsiung"
+                                                     title="National University of Kaohsiung">
+                                                                                        National University of Kaohsiung
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/275.svg?v=9.0.0" alt="National Yang Ming Chiao Tung University"
+                                                     title="National Yang Ming Chiao Tung University">
+                                                                                        National Yang Ming Chiao Tung University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3846.svg?v=9.0.0" alt="National Yunlin University of Science and Technology"
+                                                     title="National Yunlin University of Science and Technology">
+                                                                                        National Yunlin University of Science and Technology
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3342.jpg?v=9.0.0" alt="Providence University"
+                                                     title="Providence University">
+                                                                                        Providence University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/1870.svg?v=9.0.0" alt="Tamkang University"
+                                                     title="Tamkang University">
+                                                                                        Tamkang University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/5479.jpg?v=9.0.0" alt="Tatung University"
+                                                     title="Tatung University">
+                                                                                        Tatung University
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/25905.svg?v=9.0.0" alt="University of Taipei"
+                                                     title="University of Taipei">
+                                                                                        University of Taipei
+                                        </li>
+                                                                                                                                                                                                                                                    <li class="list-group-item cl_FFFFFF">
+                                                                                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                                                                                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                                     src="/images/affiliations/3353.png?v=9.0.0" alt="Yuan Ze University"
+                                                     title="Yuan Ze University">
+                                                                                        Yuan Ze University
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                                                                            <div class="col">
+                            <div class="card" style="border: none;"></div>
+                        </div>
+                                                </div>
+             
+    <p id="lastmod">
+        Last Update: Sat 12 Dec 2026 13:36:04 CST<br/>
+        using <a href="https://www.domjudge.org/" target="_top">DOMjudge</a>
+    </p>
+    </div>
+
+    <div data-submissions-modal>
+        <div class="modal fade"  tabindex="-1" role="dialog" aria-hidden="true">
+                    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                        Submissions for team
+    <span data-team></span>
+    on problem
+    <span data-problem-badge></span>
+    <span data-problem-name></span>
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                    <div class="spinner-border" role="status">
+        <span class="sr-only">Loading...</span>
+    </div>
+            </div>
+            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    Close                </button>
+                            </div>
+        </div>
+    </div>
+</div>
+    </div>
+    <script type="text/template" id="empty-submission-list">
+    <div class="alert alert-warning">No submissions</div>
+</script>
+<script type="text/template" id="submission-list">
+    <table
+        class="data-table table table-hover table-striped table-sm submissions-table">
+        <thead class="thead-light">
+        <tr>
+            <th scope="col">time</th>
+            <th scope="col">language</th>
+            <th scope="col">result</th>
+        </tr>
+        </thead>
+        <tbody data-submission-list>
+        </tbody>
+    </table>
+</script>
+<script type="text/template" id="submission-list-item">
+    <tr>
+        <td data-time></td>
+        <td class="langid" data-language-id></td>
+        <td data-verdict></td>
+    </tr>
+</script>
+            </div>
+        </div>
+    </div>
+
+<script>
+            var domjudge_base_url = "";
+        var markdownPreviewUrl = "/markdown-preview";
+    $(function () {
+        /* toggle refresh if set */
+                $('#refresh-navitem').on('click', function () {
+            toggleRefresh('?static=1', 30, 1);
+        });
+                /* Enable page refresh if set if wanted by the page, and wanted by the user */
+                enableRefresh('?static=1', 30, 1);
+        
+        initializeAjaxModals();
+    });
+</script>
+    <script>
+        initFavouriteTeams();
+        pinScoreheader();
+        initScoreboardSubmissions();
+
+                function disableRefreshOnModal() {
+            $('.modal')
+                .on('show.bs.modal', function () {
+                    disableRefresh(1);
+                })
+                .on('hidden.bs.modal', function () {
+                    enableRefresh('?static=1', 30, 1);
+                });
+        }
+        
+        var scoreboardUrl = '?static=1';
+
+        $(function () {
+            window.initializeScoreboard = function () {
+                var $newProgress = $('[data-ajax-refresh-target] > .d-none > [data-progress-bar]');
+                if ($newProgress.length) {
+                    var $oldProgress = $('body > [data-progress-bar]');
+                    $oldProgress.html($newProgress.children());
+                    $newProgress.parent().remove();
+                }
+
+                initFavouriteTeams();
+                pinScoreheader();
+                                disableRefreshOnModal();
+                                resizeMobileTeamNamesAndProblemBadges();
+                initScoreboardSubmissions();
+            };
+
+                        disableRefreshOnModal();
+                    });
+    </script>
+</body>
+</html>
