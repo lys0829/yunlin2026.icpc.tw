@@ -36,7 +36,7 @@
                 </div>
                 <div class="col-md-6 col-12 text-md-end text-start">
                     <span id="contesttimer">
-                                                                    started 21 minutes ago
+                                                                    started 22 minutes ago
                                     </span>
                 </div>
             </div>
@@ -465,7 +465,7 @@
                                     class="score_incorrect"
                                                                 >
                                                                             &nbsp;                                                                        <span>
-                                                                                    1 try
+                                                                                    2 tries
                                                                             </span>
                                 </div>
                             </a>
@@ -1702,9 +1702,153 @@
                                     </tr>
                     
                                             
-                                            <tr class="" data-team-id="48" data-team-external-id="1182368" data-team-name="BuYaoJiao">
+                                            <tr class="" data-team-id="12" data-team-external-id="1141266" data-team-name="Factorial&#x20;of&#x20;Sigma">
                                             <td class="scorepl rank">
                                                                 11
+                                                        </td>
+                                                                                <td class="scoreaf cl_FFFFFF">
+                                                                                                            <a >
+                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                        </a>
+                                                </td>
+                            <td class="scoreaf cl_FFFFFF">
+                                                                                            <a >
+                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                     src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda University"
+                                     title="Waseda University">
+                                                    </a>
+                                    </td>
+                                        <td class="scoreaf heart cl_FFFFFF"></td>
+                        <td class="scoretn cl_FFFFFF" title="Factorial of Sigma">
+                                                                                                                        <a data-bs-toggle="modal" data-bs-target="#team-modal-12" href="#">
+                    <span class="forceWidth">
+                                                Factorial of Sigma
+                    </span>
+                                            <span class="univ forceWidth">
+                                                            Waseda University
+                                                    </span>
+                                    </a>
+            </td>
+                                                                    <td class="scorenc">3</td>
+                                                            <td class="scorett">36</td>
+                                                
+                                                                                                                                                                                                                                                                                    
+                                        
+                                                                                                                                                                                    
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1141266" data-problem-id="A8-coffee">
+                                <div
+                                    class="score_correct"
+                                                                >
+                                                                            5                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                                                                                                                                                                        
+                                        
+                                                                                                                                                                                    
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1141266" data-problem-id="E8-ambassador">
+                                <div
+                                    class="score_correct"
+                                                                >
+                                                                            10                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                                                                                                                                                                        
+                                        
+                                                                                                                                                                                    
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1141266" data-problem-id="N8-rectangle">
+                                <div
+                                    class="score_correct"
+                                                                >
+                                                                            21                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
+                                            </td>
+                                    </tr>
+                    
+                                            
+                                            <tr class="" data-team-id="48" data-team-external-id="1182368" data-team-name="BuYaoJiao">
+                                            <td class="scorepl rank">
+                                                                12
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -1848,7 +1992,7 @@
                                             
                                             <tr class="" data-team-id="88" data-team-external-id="1183785" data-team-name="boss_ez">
                                             <td class="scorepl rank">
-                                                                12
+                                                                13
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -1992,7 +2136,7 @@
                                             
                                             <tr class="" data-team-id="39" data-team-external-id="1182348" data-team-name="NYCU_CartesianTree3">
                                             <td class="scorepl rank">
-                                                                13
+                                                                14
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -2261,7 +2405,7 @@
                                             
                                             <tr class="" data-team-id="107" data-team-external-id="1183946" data-team-name="NYCU_Maroon_3">
                                             <td class="scorepl rank">
-                                                                15
+                                                                16
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -2405,7 +2549,7 @@
                                             
                                             <tr class="" data-team-id="89" data-team-external-id="1183787" data-team-name="NYCU_LemonTree">
                                             <td class="scorepl rank">
-                                                                16
+                                                                17
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -2529,11 +2673,20 @@
                                                                                                                                                                                 
                     <td class="score_cell">
                                             </td>
-                                                                                                                    
+                                                                                                                                                                
                                         
                                                             
                                                                                                                                                                                 
                     <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1183787" data-problem-id="N8-rectangle">
+                                <div
+                                    class="score_incorrect"
+                                                                >
+                                                                            &nbsp;                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
                                             </td>
                                     </tr>
                     
@@ -2817,7 +2970,7 @@
                                             
                                             <tr class="" data-team-id="79" data-team-external-id="1183768" data-team-name="Gugachad&#x20;Lemma">
                                             <td class="scorepl rank">
-                                                                19
+                                                                20
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -2952,7 +3105,7 @@
                                             
                                             <tr class="" data-team-id="41" data-team-external-id="1182351" data-team-name="NightCodingKnightUnited">
                                             <td class="scorepl rank">
-                                                                20
+                                                                21
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -3221,7 +3374,7 @@
                                             
                                             <tr class="" data-team-id="105" data-team-external-id="1183940" data-team-name="QwQ_AA">
                                             <td class="scorepl rank">
-                                                                22
+                                                                23
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -3356,7 +3509,7 @@
                                             
                                             <tr class="" data-team-id="68" data-team-external-id="1183752" data-team-name="NYCU_FlowerBornWhatTree">
                                             <td class="scorepl rank">
-                                                                23
+                                                                24
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -3500,7 +3653,7 @@
                                             
                                             <tr class="" data-team-id="106" data-team-external-id="1183942" data-team-name="MangoToast">
                                             <td class="scorepl rank">
-                                                                24
+                                                                25
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -3769,7 +3922,7 @@
                                             
                                             <tr class="" data-team-id="75" data-team-external-id="1183763" data-team-name="&#x23;include&lt;seg_tree&gt;">
                                             <td class="scorepl rank">
-                                                                26
+                                                                27
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -3904,7 +4057,7 @@
                                             
                                             <tr class="" data-team-id="74" data-team-external-id="1183761" data-team-name="NYCU_FriedRice">
                                             <td class="scorepl rank">
-                                                                27
+                                                                28
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -4173,7 +4326,7 @@
                                             
                                             <tr class="" data-team-id="86" data-team-external-id="1183779" data-team-name="NCCU_FresherMan">
                                             <td class="scorepl rank">
-                                                                29
+                                                                30
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -4297,11 +4450,20 @@
                                                                                                                                                                                 
                     <td class="score_cell">
                                             </td>
-                                                                                                                    
+                                                                                                                                                                
                                         
                                                             
                                                                                                                                                                                 
                     <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1183779" data-problem-id="N8-rectangle">
+                                <div
+                                    class="score_incorrect"
+                                                                >
+                                                                            &nbsp;                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
                                             </td>
                                     </tr>
                     
@@ -4710,7 +4872,7 @@
                                             
                                             <tr class="" data-team-id="90" data-team-external-id="1183789" data-team-name="Duck&#x20;Pancakes">
                                             <td class="scorepl rank">
-                                                                33
+                                                                34
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -5122,7 +5284,7 @@
                                             
                                             <tr class="" data-team-id="11" data-team-external-id="1141259" data-team-name="RecEight">
                                             <td class="scorepl rank">
-                                                                36
+                                                                37
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -5255,144 +5417,10 @@
                                     </tr>
                     
                                             
-                                            <tr class="" data-team-id="12" data-team-external-id="1141266" data-team-name="Factorial&#x20;of&#x20;Sigma">
-                                            <td class="scorepl rank">
-                                                                37
-                                                        </td>
-                                                                                <td class="scoreaf cl_FFFFFF">
-                                                                                                            <a >
-                            <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
-                        </a>
-                                                </td>
-                            <td class="scoreaf cl_FFFFFF">
-                                                                                            <a >
-                                                                                                                    <img loading="lazy" class="affiliation-logo"
-                                     src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda University"
-                                     title="Waseda University">
-                                                    </a>
-                                    </td>
-                                        <td class="scoreaf heart cl_FFFFFF"></td>
-                        <td class="scoretn cl_FFFFFF" title="Factorial of Sigma">
-                                                                                                                        <a data-bs-toggle="modal" data-bs-target="#team-modal-12" href="#">
-                    <span class="forceWidth">
-                                                Factorial of Sigma
-                    </span>
-                                            <span class="univ forceWidth">
-                                                            Waseda University
-                                                    </span>
-                                    </a>
-            </td>
-                                                                    <td class="scorenc">2</td>
-                                                            <td class="scorett">15</td>
-                                                
-                                                                                                                                                                                                                                                                                    
-                                        
-                                                                                                                                                                                    
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1141266" data-problem-id="A8-coffee">
-                                <div
-                                    class="score_correct"
-                                                                >
-                                                                            5                                                                        <span>
-                                                                                    1 try
-                                                                            </span>
-                                </div>
-                            </a>
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                                                                                                                                                                        
-                                        
-                                                                                                                                                                                    
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1141266" data-problem-id="E8-ambassador">
-                                <div
-                                    class="score_correct"
-                                                                >
-                                                                            10                                                                        <span>
-                                                                                    1 try
-                                                                            </span>
-                                </div>
-                            </a>
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                    </tr>
-                    
-                                            
                                             <tr class="" data-team-id="52" data-team-external-id="1182377" data-team-name="O&#x28;yes&#x29;">
                                             <td class="scorepl rank">
-                                                                                                </td>
+                                                                38
+                                                        </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
                             <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
@@ -5784,11 +5812,20 @@
                                                                                                                                                                                 
                     <td class="score_cell">
                                             </td>
-                                                                                                                    
-                                        
+                                                                                                                                                                
+                                                                                    
                                                             
                                                                                                                                                                                 
                     <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1183750" data-problem-id="N8-rectangle">
+                                <div
+                                    class="score_pending"
+                                                                >
+                                                                            &nbsp;                                                                        <span>
+                                                                                    0 + 1 tries
+                                                                            </span>
+                                </div>
+                            </a>
                                             </td>
                                     </tr>
                     
@@ -10239,9 +10276,144 @@
                                     </tr>
                     
                                             
-                                            <tr class="" data-team-id="71" data-team-external-id="1183757" data-team-name="NYCU_AntUpTree">
+                                            <tr class="" data-team-id="123" data-team-external-id="1187217" data-team-name="NTNU_Sparks">
                                             <td class="scorepl rank">
                                                                 74
+                                                        </td>
+                                                                                <td class="scoreaf cl_FFFFFF">
+                                                                                                            <a >
+                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                        </a>
+                                                </td>
+                            <td class="scoreaf cl_FFFFFF">
+                                                                                            <a >
+                                                                                                                    <img loading="lazy" class="affiliation-logo"
+                                     src="/images/affiliations/1301.svg?v=9.0.0" alt="National Taiwan Normal University"
+                                     title="National Taiwan Normal University">
+                                                    </a>
+                                    </td>
+                                        <td class="scoreaf heart cl_FFFFFF"></td>
+                        <td class="scoretn cl_FFFFFF" title="NTNU_Sparks">
+                                                                                                                        <a data-bs-toggle="modal" data-bs-target="#team-modal-123" href="#">
+                    <span class="forceWidth">
+                                                NTNU_Sparks
+                    </span>
+                                            <span class="univ forceWidth">
+                                                            National Taiwan Normal University
+                                                    </span>
+                                    </a>
+            </td>
+                                                                    <td class="scorenc">2</td>
+                                                            <td class="scorett">26</td>
+                                                
+                                                                                                                                                                                                                                                                                    
+                                        
+                                                                                                                                                                                    
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1187217" data-problem-id="A8-coffee">
+                                <div
+                                    class="score_correct"
+                                                                >
+                                                                            5                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                                                                                                                                                                        
+                                        
+                                                                                                                                                                                    
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1187217" data-problem-id="E8-ambassador">
+                                <div
+                                    class="score_correct"
+                                                                >
+                                                                            21                                                                        <span>
+                                                                                    1 try
+                                                                            </span>
+                                </div>
+                            </a>
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                                                                                                    
+                                        
+                                                            
+                                                                                                                                                                                
+                    <td class="score_cell">
+                                            </td>
+                                    </tr>
+                    
+                                            
+                                            <tr class="" data-team-id="71" data-team-external-id="1183757" data-team-name="NYCU_AntUpTree">
+                                            <td class="scorepl rank">
+                                                                75
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -10376,7 +10548,7 @@
                                             
                                             <tr class="" data-team-id="25" data-team-external-id="1182330" data-team-name="YZU_Dijkstonaut">
                                             <td class="scorepl rank">
-                                                                75
+                                                                76
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -10511,7 +10683,7 @@
                                             
                                             <tr class="" data-team-id="36" data-team-external-id="1182342" data-team-name="Mom&#x21;&#x20;I&#x20;don&#x27;t&#x20;know&#x20;how&#x20;to&#x20;code">
                                             <td class="scorepl rank">
-                                                                76
+                                                                77
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -10646,7 +10818,7 @@
                                             
                                             <tr class="" data-team-id="113" data-team-external-id="1183969" data-team-name="24YearOldIsStudent">
                                             <td class="scorepl rank">
-                                                                77
+                                                                78
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -10781,7 +10953,7 @@
                                             
                                             <tr class="" data-team-id="121" data-team-external-id="1185639" data-team-name="Chromatic&#x20;Trinity">
                                             <td class="scorepl rank">
-                                                                78
+                                                                79
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -10916,7 +11088,7 @@
                                             
                                             <tr class="" data-team-id="80" data-team-external-id="1183769" data-team-name="stack&#x20;underflow&#x20;super&#x20;ultra&#x20;generator">
                                             <td class="scorepl rank">
-                                                                79
+                                                                80
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -11051,7 +11223,7 @@
                                             
                                             <tr class="" data-team-id="35" data-team-external-id="1182341" data-team-name="ntubisgod">
                                             <td class="scorepl rank">
-                                                                80
+                                                                81
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -11186,7 +11358,7 @@
                                             
                                             <tr class="" data-team-id="22" data-team-external-id="1182327" data-team-name="Peko&#x20;ra&#x20;story">
                                             <td class="scorepl rank">
-                                                                81
+                                                                82
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -11321,7 +11493,7 @@
                                             
                                             <tr class="" data-team-id="112" data-team-external-id="1183967" data-team-name="HTT">
                                             <td class="scorepl rank">
-                                                                82
+                                                                83
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -11447,7 +11619,7 @@
                                             
                                             <tr class="" data-team-id="49" data-team-external-id="1182369" data-team-name="Anon&#x20;NCNU">
                                             <td class="scorepl rank">
-                                                                83
+                                                                84
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -12082,7 +12254,7 @@
                                             
                                             <tr class="" data-team-id="92" data-team-external-id="1183793" data-team-name="DSking">
                                             <td class="scorepl rank">
-                                                                88
+                                                                89
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -12662,7 +12834,7 @@
                                     class="score_incorrect"
                                                                 >
                                                                             &nbsp;                                                                        <span>
-                                                                                    1 try
+                                                                                    2 tries
                                                                             </span>
                                 </div>
                             </a>
@@ -12860,7 +13032,7 @@
                                             
                                             <tr class="" data-team-id="58" data-team-external-id="1182386" data-team-name="Ctrl&#x20;C&#x20;&#x2B;&#x20;Ctrl&#x20;V">
                                             <td class="scorepl rank">
-                                                                94
+                                                                95
                                                         </td>
                                                                                 <td class="scoreaf cl_FFFFFF">
                                                                                                             <a >
@@ -13194,131 +13366,6 @@
                                                                             </span>
                                 </div>
                             </a>
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                    </tr>
-                    
-                                            
-                                            <tr class="" data-team-id="123" data-team-external-id="1187217" data-team-name="NTNU_Sparks">
-                                            <td class="scorepl rank">
-                                                                                                </td>
-                                                                                <td class="scoreaf cl_FFFFFF">
-                                                                                                            <a >
-                            <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
-                        </a>
-                                                </td>
-                            <td class="scoreaf cl_FFFFFF">
-                                                                                            <a >
-                                                                                                                    <img loading="lazy" class="affiliation-logo"
-                                     src="/images/affiliations/1301.svg?v=9.0.0" alt="National Taiwan Normal University"
-                                     title="National Taiwan Normal University">
-                                                    </a>
-                                    </td>
-                                        <td class="scoreaf heart cl_FFFFFF"></td>
-                        <td class="scoretn cl_FFFFFF" title="NTNU_Sparks">
-                                                                                                                        <a data-bs-toggle="modal" data-bs-target="#team-modal-123" href="#">
-                    <span class="forceWidth">
-                                                NTNU_Sparks
-                    </span>
-                                            <span class="univ forceWidth">
-                                                            National Taiwan Normal University
-                                                    </span>
-                                    </a>
-            </td>
-                                                                    <td class="scorenc">1</td>
-                                                            <td class="scorett">5</td>
-                                                
-                                                                                                                                                                                                                                                                                    
-                                        
-                                                                                                                                                                                    
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                                    <a href="#" data-submissions-url="/public/submissions-data.json" data-team-id="1187217" data-problem-id="A8-coffee">
-                                <div
-                                    class="score_correct"
-                                                                >
-                                                                            5                                                                        <span>
-                                                                                    1 try
-                                                                            </span>
-                                </div>
-                            </a>
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
-                                            </td>
-                                                                                                                    
-                                        
-                                                            
-                                                                                                                                                                                
-                    <td class="score_cell">
                                             </td>
                                                                                                                     
                                         
@@ -15040,7 +15087,7 @@
                     <tr style="border-top: 2px solid black;">
                                                                                                                                                                 <td class="scoresummary" title="Summary" colspan="5">Summary</td>
                                                 <td title="total solved" class="scorenc">
-                        202
+                        204
                     </td>
                                                     <td></td>
                                                                         <td style="text-align: left;">
@@ -15131,7 +15178,7 @@
 
                         <i class="fas fa-thumbs-down fa-fw"></i>
                         <span class="submreject" style="font-size:90%;" title="number of rejected submissions">
-                                1
+                                2
                             </span>
                         <br/>
 
@@ -15151,13 +15198,13 @@
                                                             <a >
                         <i class="fas fa-thumbs-up fa-fw"></i>
                         <span class="submcorrect" style="font-size:90%;" title="number of accepted submissions">
-                                81
+                                82
                             </span>
                         <br/>
 
                         <i class="fas fa-thumbs-down fa-fw"></i>
                         <span class="submreject" style="font-size:90%;" title="number of rejected submissions">
-                                16
+                                17
                             </span>
                         <br/>
 
@@ -15385,19 +15432,19 @@
                                                             <a >
                         <i class="fas fa-thumbs-up fa-fw"></i>
                         <span class="submcorrect" style="font-size:90%;" title="number of accepted submissions">
-                                7
+                                8
                             </span>
                         <br/>
 
                         <i class="fas fa-thumbs-down fa-fw"></i>
                         <span class="submreject" style="font-size:90%;" title="number of rejected submissions">
-                                4
+                                6
                             </span>
                         <br/>
 
                         <i class="fas fa-question-circle fa-fw"></i>
                         <span class="submpend" style="font-size:90%;" title="number of pending submissions">
-                                0
+                                1
                             </span>
                         <br/>
 
@@ -16855,6 +16902,148 @@
                         
                         <tr
         class=""
+        data-team-id="12"
+        data-team-external-id="1141266"
+        data-team-name="Factorial&#x20;of&#x20;Sigma"
+        style="border-bottom-width: 0; height: 28px;">
+                    <td class="scorepl">
+                            </td>
+                                                        <td class="scoreaf cl_FFFFFF">
+                                                                                        <a >
+                        <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
+                    </a>
+                                    </td>
+                    <td class="scoreaf cl_FFFFFF">
+                                                                            <a >
+                                                                                                    <img loading="lazy" width="16px" height="16px"
+                                 src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda University"
+                                 title="Waseda University">
+                                            </a>
+                            </td>
+                            <td class="scoreaf heart cl_FFFFFF"></td>
+                <td class="scoretn cl_FFFFFF" title="Factorial of Sigma">
+                                                                <a data-bs-toggle="modal" data-bs-target="#team-modal-12" href="#">
+                    <span class="forceWidth">
+                                                Factorial of Sigma
+                    </span>
+                            <span class="univ forceWidth">
+                                                            Waseda University
+                                                    </span>
+                    </a>
+        </td>
+                                                        <td class="scorenc" rowspan="2">3<br/><span class="scorett" style="font-weight: normal;">36</span></td>
+            </tr>
+        <tr style="height: 32px;">
+            <td>
+                                <span class="d-block me-2 rank">
+                                            11
+                                    </span>
+                            </td>
+                                                                                            <td colspan="4">
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #eacc49; min-width: 18px; border: 1px solid #aa8c09;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="A8-coffee">
+    <span style="color: #000000;">A</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="B8-exam">
+    <span style="color: silver;">B</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="C8-solar-panel">
+    <span style="color: silver;">C</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="D8-formula">
+    <span style="color: silver;">D</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #81ad39; min-width: 18px; border: 1px solid #416d00;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="E8-ambassador">
+    <span style="color: #000000;">E</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="F8-pilgrimage">
+    <span style="color: silver;">F</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="G8-hitogata">
+    <span style="color: silver;">G</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="H8-producer-bafuko">
+    <span style="color: silver;">H</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="I8-music2">
+    <span style="color: silver;">I</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="J8-triangular">
+    <span style="color: silver;">J</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="K8-gcd">
+    <span style="color: silver;">K</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="L8-tourney2">
+    <span style="color: silver;">L</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="M9-inversion">
+    <span style="color: silver;">M</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #18815b; min-width: 18px; border: 1px solid #00411b;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1141266"
+      data-problem-id="N8-rectangle">
+    <span style="color: #ffffff;">N</span>
+</span>
+                            </td>
+        </tr>
+            
+                        
+                        <tr
+        class=""
         data-team-id="48"
         data-team-external-id="1182368"
         data-team-name="BuYaoJiao"
@@ -16889,7 +17078,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            11
+                                            12
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -17031,7 +17220,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            12
+                                            13
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -17173,7 +17362,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            13
+                                            14
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -17456,7 +17645,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            15
+                                            16
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -17598,7 +17787,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            16
+                                            17
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -17693,13 +17882,13 @@
       data-problem-id="M9-inversion">
     <span style="color: silver;">M</span>
 </span>
-                                                        <span class="badge problem-badge"
+                                                        <span><span class="strike-diagonal"><span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
       data-team-id="1183787"
       data-problem-id="N8-rectangle">
     <span style="color: silver;">N</span>
-</span>
+</span></span></span>
                             </td>
         </tr>
             
@@ -18022,7 +18211,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            19
+                                            20
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -18164,7 +18353,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            20
+                                            21
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -18447,7 +18636,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            22
+                                            23
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -18589,7 +18778,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            23
+                                            24
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -18731,7 +18920,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            24
+                                            25
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -19014,7 +19203,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            26
+                                            27
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -19156,7 +19345,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            27
+                                            28
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -19439,7 +19628,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            29
+                                            30
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -19534,13 +19723,13 @@
       data-problem-id="M9-inversion">
     <span style="color: silver;">M</span>
 </span>
-                                                        <span class="badge problem-badge"
+                                                        <span><span class="strike-diagonal"><span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
       data-team-id="1183779"
       data-problem-id="N8-rectangle">
     <span style="color: silver;">N</span>
-</span>
+</span></span></span>
                             </td>
         </tr>
             
@@ -20004,7 +20193,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            33
+                                            34
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -20428,148 +20617,6 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            36
-                                    </span>
-                            </td>
-                                                                                            <td colspan="4">
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #eacc49; min-width: 18px; border: 1px solid #aa8c09;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="A8-coffee">
-    <span style="color: #000000;">A</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="B8-exam">
-    <span style="color: silver;">B</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="C8-solar-panel">
-    <span style="color: silver;">C</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="D8-formula">
-    <span style="color: silver;">D</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #81ad39; min-width: 18px; border: 1px solid #416d00;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="E8-ambassador">
-    <span style="color: #000000;">E</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="F8-pilgrimage">
-    <span style="color: silver;">F</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="G8-hitogata">
-    <span style="color: silver;">G</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="H8-producer-bafuko">
-    <span style="color: silver;">H</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="I8-music2">
-    <span style="color: silver;">I</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="J8-triangular">
-    <span style="color: silver;">J</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="K8-gcd">
-    <span style="color: silver;">K</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="L8-tourney2">
-    <span style="color: silver;">L</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="M9-inversion">
-    <span style="color: silver;">M</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141259"
-      data-problem-id="N8-rectangle">
-    <span style="color: silver;">N</span>
-</span>
-                            </td>
-        </tr>
-            
-                        
-                        <tr
-        class=""
-        data-team-id="12"
-        data-team-external-id="1141266"
-        data-team-name="Factorial&#x20;of&#x20;Sigma"
-        style="border-bottom-width: 0; height: 28px;">
-                    <td class="scorepl">
-                            </td>
-                                                        <td class="scoreaf cl_FFFFFF">
-                                                                                        <a >
-                        <img loading="lazy" src="/flags/4x3/jp.svg?v=9.0.0" alt="JPN" title="Japan" class="countryflag">
-                    </a>
-                                    </td>
-                    <td class="scoreaf cl_FFFFFF">
-                                                                            <a >
-                                                                                                    <img loading="lazy" width="16px" height="16px"
-                                 src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda University"
-                                 title="Waseda University">
-                                            </a>
-                            </td>
-                            <td class="scoreaf heart cl_FFFFFF"></td>
-                <td class="scoretn cl_FFFFFF" title="Factorial of Sigma">
-                                                                <a data-bs-toggle="modal" data-bs-target="#team-modal-12" href="#">
-                    <span class="forceWidth">
-                                                Factorial of Sigma
-                    </span>
-                            <span class="univ forceWidth">
-                                                            Waseda University
-                                                    </span>
-                    </a>
-        </td>
-                                                        <td class="scorenc" rowspan="2">2<br/><span class="scorett" style="font-weight: normal;">15</span></td>
-            </tr>
-        <tr style="height: 32px;">
-            <td>
-                                <span class="d-block me-2 rank">
                                             37
                                     </span>
                             </td>
@@ -20577,98 +20624,98 @@
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #eacc49; min-width: 18px; border: 1px solid #aa8c09;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="A8-coffee">
     <span style="color: #000000;">A</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="B8-exam">
     <span style="color: silver;">B</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="C8-solar-panel">
     <span style="color: silver;">C</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="D8-formula">
     <span style="color: silver;">D</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #81ad39; min-width: 18px; border: 1px solid #416d00;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="E8-ambassador">
     <span style="color: #000000;">E</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="F8-pilgrimage">
     <span style="color: silver;">F</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="G8-hitogata">
     <span style="color: silver;">G</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="H8-producer-bafuko">
     <span style="color: silver;">H</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="I8-music2">
     <span style="color: silver;">I</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="J8-triangular">
     <span style="color: silver;">J</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="K8-gcd">
     <span style="color: silver;">K</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="L8-tourney2">
     <span style="color: silver;">L</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="M9-inversion">
     <span style="color: silver;">M</span>
 </span>
                                                         <span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
-      data-team-id="1141266"
+      data-team-id="1141259"
       data-problem-id="N8-rectangle">
     <span style="color: silver;">N</span>
 </span>
@@ -20712,7 +20759,8 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                                        </span>
+                                            38
+                                    </span>
                             </td>
                                                                                             <td colspan="4">
                                                         <span class="badge problem-badge"
@@ -21089,13 +21137,13 @@
       data-problem-id="M9-inversion">
     <span style="color: silver;">M</span>
 </span>
-                                                        <span class="badge problem-badge"
+                                                        <span><span class="mobile-pending"><span class="badge problem-badge"
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
       data-team-id="1183750"
       data-problem-id="N8-rectangle">
     <span style="color: silver;">N</span>
-</span>
+</span></span></span>
                             </td>
         </tr>
             
@@ -25779,6 +25827,148 @@
                         
                         <tr
         class=""
+        data-team-id="123"
+        data-team-external-id="1187217"
+        data-team-name="NTNU_Sparks"
+        style="border-bottom-width: 0; height: 28px;">
+                    <td class="scorepl">
+                            </td>
+                                                        <td class="scoreaf cl_FFFFFF">
+                                                                                        <a >
+                        <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
+                    </a>
+                                    </td>
+                    <td class="scoreaf cl_FFFFFF">
+                                                                            <a >
+                                                                                                    <img loading="lazy" width="16px" height="16px"
+                                 src="/images/affiliations/1301.svg?v=9.0.0" alt="National Taiwan Normal University"
+                                 title="National Taiwan Normal University">
+                                            </a>
+                            </td>
+                            <td class="scoreaf heart cl_FFFFFF"></td>
+                <td class="scoretn cl_FFFFFF" title="NTNU_Sparks">
+                                                                <a data-bs-toggle="modal" data-bs-target="#team-modal-123" href="#">
+                    <span class="forceWidth">
+                                                NTNU_Sparks
+                    </span>
+                            <span class="univ forceWidth">
+                                                            National Taiwan Normal University
+                                                    </span>
+                    </a>
+        </td>
+                                                        <td class="scorenc" rowspan="2">2<br/><span class="scorett" style="font-weight: normal;">26</span></td>
+            </tr>
+        <tr style="height: 32px;">
+            <td>
+                                <span class="d-block me-2 rank">
+                                            74
+                                    </span>
+                            </td>
+                                                                                            <td colspan="4">
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #eacc49; min-width: 18px; border: 1px solid #aa8c09;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="A8-coffee">
+    <span style="color: #000000;">A</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="B8-exam">
+    <span style="color: silver;">B</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="C8-solar-panel">
+    <span style="color: silver;">C</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="D8-formula">
+    <span style="color: silver;">D</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #81ad39; min-width: 18px; border: 1px solid #416d00;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="E8-ambassador">
+    <span style="color: #000000;">E</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="F8-pilgrimage">
+    <span style="color: silver;">F</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="G8-hitogata">
+    <span style="color: silver;">G</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="H8-producer-bafuko">
+    <span style="color: silver;">H</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="I8-music2">
+    <span style="color: silver;">I</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="J8-triangular">
+    <span style="color: silver;">J</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="K8-gcd">
+    <span style="color: silver;">K</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="L8-tourney2">
+    <span style="color: silver;">L</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="M9-inversion">
+    <span style="color: silver;">M</span>
+</span>
+                                                        <span class="badge problem-badge"
+      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
+      data-submissions-url="/public/submissions-data.json"
+      data-team-id="1187217"
+      data-problem-id="N8-rectangle">
+    <span style="color: silver;">N</span>
+</span>
+                            </td>
+        </tr>
+            
+                        
+                        <tr
+        class=""
         data-team-id="71"
         data-team-external-id="1183757"
         data-team-name="NYCU_AntUpTree"
@@ -25813,7 +26003,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            74
+                                            75
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -25955,7 +26145,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            75
+                                            76
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26097,7 +26287,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            76
+                                            77
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26239,7 +26429,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            77
+                                            78
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26381,7 +26571,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            78
+                                            79
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26523,7 +26713,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            79
+                                            80
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26665,7 +26855,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            80
+                                            81
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26807,7 +26997,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            81
+                                            82
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -26949,7 +27139,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            82
+                                            83
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -27091,7 +27281,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            83
+                                            84
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -27797,7 +27987,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            88
+                                            89
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -28644,7 +28834,7 @@
         <tr style="height: 32px;">
             <td>
                                 <span class="d-block me-2 rank">
-                                            94
+                                            95
                                     </span>
                             </td>
                                                                                             <td colspan="4">
@@ -29025,147 +29215,6 @@
       style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
       data-submissions-url="/public/submissions-data.json"
       data-team-id="1183823"
-      data-problem-id="N8-rectangle">
-    <span style="color: silver;">N</span>
-</span>
-                            </td>
-        </tr>
-            
-                        
-                        <tr
-        class=""
-        data-team-id="123"
-        data-team-external-id="1187217"
-        data-team-name="NTNU_Sparks"
-        style="border-bottom-width: 0; height: 28px;">
-                    <td class="scorepl">
-                            </td>
-                                                        <td class="scoreaf cl_FFFFFF">
-                                                                                        <a >
-                        <img loading="lazy" src="/flags/4x3/tw.svg?v=9.0.0" alt="TWN" title="Taiwan" class="countryflag">
-                    </a>
-                                    </td>
-                    <td class="scoreaf cl_FFFFFF">
-                                                                            <a >
-                                                                                                    <img loading="lazy" width="16px" height="16px"
-                                 src="/images/affiliations/1301.svg?v=9.0.0" alt="National Taiwan Normal University"
-                                 title="National Taiwan Normal University">
-                                            </a>
-                            </td>
-                            <td class="scoreaf heart cl_FFFFFF"></td>
-                <td class="scoretn cl_FFFFFF" title="NTNU_Sparks">
-                                                                <a data-bs-toggle="modal" data-bs-target="#team-modal-123" href="#">
-                    <span class="forceWidth">
-                                                NTNU_Sparks
-                    </span>
-                            <span class="univ forceWidth">
-                                                            National Taiwan Normal University
-                                                    </span>
-                    </a>
-        </td>
-                                                        <td class="scorenc" rowspan="2">1<br/><span class="scorett" style="font-weight: normal;">5</span></td>
-            </tr>
-        <tr style="height: 32px;">
-            <td>
-                                <span class="d-block me-2 rank">
-                                                        </span>
-                            </td>
-                                                                                            <td colspan="4">
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #eacc49; min-width: 18px; border: 1px solid #aa8c09;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="A8-coffee">
-    <span style="color: #000000;">A</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="B8-exam">
-    <span style="color: silver;">B</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="C8-solar-panel">
-    <span style="color: silver;">C</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="D8-formula">
-    <span style="color: silver;">D</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="E8-ambassador">
-    <span style="color: silver;">E</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="F8-pilgrimage">
-    <span style="color: silver;">F</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="G8-hitogata">
-    <span style="color: silver;">G</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="H8-producer-bafuko">
-    <span style="color: silver;">H</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="I8-music2">
-    <span style="color: silver;">I</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="J8-triangular">
-    <span style="color: silver;">J</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="K8-gcd">
-    <span style="color: silver;">K</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="L8-tourney2">
-    <span style="color: silver;">L</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
-      data-problem-id="M9-inversion">
-    <span style="color: silver;">M</span>
-</span>
-                                                        <span class="badge problem-badge"
-      style="font-size: x-small; background-color: #F5F5F5; min-width: 18px; border: 1px solid linen;"
-      data-submissions-url="/public/submissions-data.json"
-      data-team-id="1187217"
       data-problem-id="N8-rectangle">
     <span style="color: silver;">N</span>
 </span>
@@ -31466,6 +31515,51 @@
         </div>
     </div>
 </div>
+            <div class="modal fade" id="team-modal-12" tabindex="-1" role="dialog" aria-hidden="true">
+                    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    Factorial of Sigma                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                                
+    <div class="row">
+        <div class="col-lg-6">
+            <table class="table table-sm table-striped">
+                <tr>
+                    <th>Name</th>
+                    <td>Factorial of Sigma</td>
+                </tr>
+                <tr>
+                    <th>Category</th>
+                    <td>Foreign teams</td>
+                </tr>
+                                                    <tr>
+                        <th>Affiliation</th>
+                        <td>
+                                                                                                    <img src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda U"
+                                 title="Waseda U" class="affiliation-logo">
+                        Waseda University</td>
+                    </tr>
+                                            <tr>
+                            <th>Country</th>
+                            <td>
+                                <img src="/flags/4x3/jp.svg?v=9.0.0" alt="" class="countryflag"> Japan
+                            </td>
+                        </tr>
+                                                                </table>
+        </div>
+                </div>
+                        </div>
+            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    Close                </button>
+                            </div>
+        </div>
+    </div>
+</div>
             <div class="modal fade" id="team-modal-48" tabindex="-1" role="dialog" aria-hidden="true">
                     <div class="modal-dialog modal-lg" role="document">
         <div class="modal-content">
@@ -32618,51 +32712,6 @@
                                                                                                     <img src="/images/affiliations/1987.svg?v=9.0.0" alt="U Tokyo"
                                  title="U Tokyo" class="affiliation-logo">
                         The University of Tokyo</td>
-                    </tr>
-                                            <tr>
-                            <th>Country</th>
-                            <td>
-                                <img src="/flags/4x3/jp.svg?v=9.0.0" alt="" class="countryflag"> Japan
-                            </td>
-                        </tr>
-                                                                </table>
-        </div>
-                </div>
-                        </div>
-            <div class="modal-footer">
-                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
-                    Close                </button>
-                            </div>
-        </div>
-    </div>
-</div>
-            <div class="modal fade" id="team-modal-12" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title">
-                    Factorial of Sigma                </h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                                
-    <div class="row">
-        <div class="col-lg-6">
-            <table class="table table-sm table-striped">
-                <tr>
-                    <th>Name</th>
-                    <td>Factorial of Sigma</td>
-                </tr>
-                <tr>
-                    <th>Category</th>
-                    <td>Foreign teams</td>
-                </tr>
-                                                    <tr>
-                        <th>Affiliation</th>
-                        <td>
-                                                                                                    <img src="/images/affiliations/2675.svg?v=9.0.0" alt="Waseda U"
-                                 title="Waseda U" class="affiliation-logo">
-                        Waseda University</td>
                     </tr>
                                             <tr>
                             <th>Country</th>
@@ -34301,6 +34350,51 @@
         </div>
     </div>
 </div>
+            <div class="modal fade" id="team-modal-123" tabindex="-1" role="dialog" aria-hidden="true">
+                    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    NTNU_Sparks                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                                
+    <div class="row">
+        <div class="col-lg-6">
+            <table class="table table-sm table-striped">
+                <tr>
+                    <th>Name</th>
+                    <td>NTNU_Sparks</td>
+                </tr>
+                <tr>
+                    <th>Category</th>
+                    <td>Yunlin On-Site Contest</td>
+                </tr>
+                                                    <tr>
+                        <th>Affiliation</th>
+                        <td>
+                                                                                                    <img src="/images/affiliations/1301.svg?v=9.0.0" alt="NTNU"
+                                 title="NTNU" class="affiliation-logo">
+                        National Taiwan Normal University</td>
+                    </tr>
+                                            <tr>
+                            <th>Country</th>
+                            <td>
+                                <img src="/flags/4x3/tw.svg?v=9.0.0" alt="" class="countryflag"> Taiwan
+                            </td>
+                        </tr>
+                                                                </table>
+        </div>
+                </div>
+                        </div>
+            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    Close                </button>
+                            </div>
+        </div>
+    </div>
+</div>
             <div class="modal fade" id="team-modal-71" tabindex="-1" role="dialog" aria-hidden="true">
                     <div class="modal-dialog modal-lg" role="document">
         <div class="modal-content">
@@ -35336,51 +35430,6 @@
         </div>
     </div>
 </div>
-            <div class="modal fade" id="team-modal-123" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title">
-                    NTNU_Sparks                </h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                                
-    <div class="row">
-        <div class="col-lg-6">
-            <table class="table table-sm table-striped">
-                <tr>
-                    <th>Name</th>
-                    <td>NTNU_Sparks</td>
-                </tr>
-                <tr>
-                    <th>Category</th>
-                    <td>Yunlin On-Site Contest</td>
-                </tr>
-                                                    <tr>
-                        <th>Affiliation</th>
-                        <td>
-                                                                                                    <img src="/images/affiliations/1301.svg?v=9.0.0" alt="NTNU"
-                                 title="NTNU" class="affiliation-logo">
-                        National Taiwan Normal University</td>
-                    </tr>
-                                            <tr>
-                            <th>Country</th>
-                            <td>
-                                <img src="/flags/4x3/tw.svg?v=9.0.0" alt="" class="countryflag"> Taiwan
-                            </td>
-                        </tr>
-                                                                </table>
-        </div>
-                </div>
-                        </div>
-            <div class="modal-footer">
-                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
-                    Close                </button>
-                            </div>
-        </div>
-    </div>
-</div>
             <div class="modal fade" id="team-modal-13" tabindex="-1" role="dialog" aria-hidden="true">
                     <div class="modal-dialog modal-lg" role="document">
         <div class="modal-content">
@@ -36005,7 +36054,7 @@
 
      
     <p id="lastmod">
-        Last Update: Sun 13 Dec 2026 09:51:04 CST<br/>
+        Last Update: Sun 13 Dec 2026 09:52:07 CST<br/>
         using <a href="https://www.domjudge.org/" target="_top">DOMjudge</a>
     </p>
     </div>
